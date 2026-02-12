@@ -1,0 +1,20 @@
+{
+    "manifest_version":3,
+    "name":"Video Summarizer",
+    "version":"1.0",
+    "description":"Summarises any video with captions",
+    "permissions":["activeTab","scripting"],
+     "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://generativelanguage.googleapis.com/*",
+     "https://api.cohere.ai/*"
+  ],
+    "action":{
+        "default_popup":"popup.html"
+    },
+    "background": {
+  "service_worker": "background.js"
+}
+
+    
+}
